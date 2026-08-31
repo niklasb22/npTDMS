@@ -21,6 +21,7 @@ class BaseSegmentObject(object):
         self.data_size = 0
         self.has_data = False
         self.data_type = None
+        self.unused = None
 
     def read_raw_data_index(self, file, raw_data_index_header, endianness):
         """ Read the raw data index for a single object in a segment
